@@ -21,6 +21,9 @@ All examples follow **one fictional product, Demo Booking App**, so you can foll
 | Test Scenarios | [04-test-scenarios](04-test-scenarios/) |
 | Test Cases | [05-test-cases](05-test-cases/) |
 | Smoke / Regression / Release checklists | [06-checklists](06-checklists/) |
+| **New:** Mobile Testing Checklist | [Read](06-checklists/mobile-testing-checklist.md) · [CSV](06-checklists/mobile-testing-checklist.csv) |
+| **New:** API Negative Testing Checklist | [Read](06-checklists/api-negative-testing-checklist.md) · [CSV](06-checklists/api-negative-testing-checklist.csv) |
+| **New:** GenAI Response Evaluation Checklist | [Read](06-checklists/genai-response-evaluation-checklist.md) · [CSV](06-checklists/genai-response-evaluation-checklist.csv) |
 | Bug Reports | [07-bug-reporting](07-bug-reporting/) |
 | Exploratory Testing | [08-exploratory-testing](08-exploratory-testing/) |
 | Test Execution results | [09-test-execution](09-test-execution/) |
@@ -73,6 +76,7 @@ Short explanations, real-life situations, tables and checklists. Less theory, mo
 ## Using the templates
 
 - Copy any template into Confluence, Google Docs, Jira, a test management tool, or a Markdown file.
+- The CSV checklists open in Excel, Google Sheets and Numbers.
 - Delete the hints in *italics*.
 - Keep the IDs. They are what makes traceability possible.
 - Make it shorter for small changes. A one-line bug fix doesn't need a 10-section test plan.
